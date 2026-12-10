@@ -307,6 +307,27 @@ main > section:first-child {
   text-decoration: none;
 }
 
+button.cta {
+  border: 0;
+  font-family: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+button.cta:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 2px;
+}
+
+.copy-email-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* Proof strip: three short stats under the homepage intro */
 
 .proof-strip {
@@ -315,7 +336,7 @@ main > section:first-child {
   padding: 0;
   margin-top: var(--space-8);
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--space-4);
 }
 
