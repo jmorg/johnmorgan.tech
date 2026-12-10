@@ -3,7 +3,6 @@
 // No mailbox: route this with email forwarding at Squarespace Domains, which hosts DNS for johnmorgan.tech.
 // Until that is set up, mail to this address bounces.
 export const EMAIL_ADDRESS = 'john@johnmorgan.tech';
-export const EMAIL_URL = `mailto:${EMAIL_ADDRESS}`;
 
 export const LINKEDIN_URL = 'https://linkedin.com/in/jnmorgan5';
 

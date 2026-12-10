@@ -4,7 +4,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { Image } from 'astro:assets';
 import headshot from '../assets/headshot.jpg';
-import { EMAIL_URL } from '../data/links';
+import CopyEmailButton from '../components/CopyEmailButton.astro';
 ---
 
 <Layout
@@ -39,7 +39,7 @@ import { EMAIL_URL } from '../data/links';
         Now I work with founders part-time, as a fractional CTO or advisor, on the problems that
         show up between "a few engineers" and "a real engineering org."
       </p>
-      <a class="cta" href={EMAIL_URL}>Email me &rarr;</a>
+      <CopyEmailButton showAddress />
 
       <ul class="proof-strip">
         <li><strong>3 &rarr; 15</strong> engineers built and led</li>

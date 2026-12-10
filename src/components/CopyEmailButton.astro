@@ -1,17 +1,35 @@
 ---
-// A button that copies the contact address instead of opening a mail client (mailto).
+// Copies the contact address instead of opening a mail client (mailto).
+// variant 'button': the accent button, optionally followed by the address in plain text.
+// variant 'link': looks like a link whose text is the address itself.
 import { EMAIL_ADDRESS } from '../data/links';
+
+interface Props {
+  variant?: 'button' | 'link';
+  showAddress?: boolean;
+}
+
+const { variant = 'button', showAddress = false } = Astro.props;
+const label = variant === 'link' ? EMAIL_ADDRESS : 'Copy my email';
 ---
 
-<button type="button" class="cta copy-email" data-email={EMAIL_ADDRESS}>
-  <span class="copy-email-label">Copy my email</span>
-</button>
-<span class="copy-email-status" role="status" aria-live="polite"></span>
+<span class="copy-email-wrap">
+  <button
+    type="button"
+    class:list={['copy-email', variant === 'button' ? 'cta' : 'link-button']}
+    data-email={EMAIL_ADDRESS}
+    title={variant === 'link' ? 'Copy email address' : undefined}
+  >
+    <span class="copy-email-label">{label}</span>
+  </button>
+  {showAddress && <span class="copy-email-address">{EMAIL_ADDRESS}</span>}
+  <span class="copy-email-status" role="status" aria-live="polite"></span>
+</span>
 
 <script>
   for (const button of document.querySelectorAll<HTMLButtonElement>('.copy-email')) {
     const label = button.querySelector('.copy-email-label')!;
-    const status = button.nextElementSibling as HTMLElement;
+    const status = button.parentElement!.querySelector('.copy-email-status')!;
     const original = label.textContent;
     let timer: number | undefined;
     button.addEventListener('click', async () => {
