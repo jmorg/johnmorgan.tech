@@ -1,7 +1,6 @@
 // Shared contact links.
 
-// No mailbox: route this with email forwarding at Squarespace Domains, which hosts DNS for johnmorgan.tech.
-// Until that is set up, mail to this address bounces.
+// No mailbox: mail to this address is forwarded by Squarespace Domains, which hosts DNS for johnmorgan.tech.
 export const EMAIL_ADDRESS = 'john@johnmorgan.tech';
 
 export const LINKEDIN_URL = 'https://linkedin.com/in/jnmorgan5';
