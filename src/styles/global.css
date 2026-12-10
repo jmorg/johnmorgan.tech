@@ -347,6 +347,29 @@ main > section:first-child {
   border: 1px solid var(--border);
 }
 
+/* Testimonial quote on /consulting */
+
+.testimonial {
+  margin: 0;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--accent);
+}
+
+.testimonial blockquote {
+  margin: 0;
+}
+
+.testimonial blockquote p {
+  color: var(--fg);
+}
+
+.testimonial figcaption {
+  margin-top: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--fg-dim);
+}
+
 @media (max-width: 480px) {
   .proof-strip {
     grid-template-columns: 1fr;
