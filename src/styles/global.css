@@ -307,13 +307,48 @@ main > section:first-child {
   text-decoration: none;
 }
 
+/* Homepage intro: headshot beside the title and lead */
+
+.intro-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-6);
+  margin-bottom: var(--space-4);
+}
+
+.intro-head .lead {
+  margin-bottom: 0;
+}
+
 .headshot {
-  float: right;
+  flex-shrink: 0;
   width: 112px;
   height: 112px;
-  margin: 0 0 var(--space-4) var(--space-6);
   border-radius: 50%;
   border: 1px solid var(--border);
+}
+
+/* Homepage roles: one line each, details on /experience */
+
+.role-list {
+  list-style: none;
+  padding: 0;
+}
+
+.role-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin: 0;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border);
+  color: var(--fg);
+}
+
+.role-list li:last-child {
+  border-bottom: 1px solid var(--border);
 }
 
 /* Testimonial quote on /consulting */
@@ -341,9 +376,8 @@ main > section:first-child {
 
 @media (max-width: 480px) {
   .headshot {
-    width: 80px;
-    height: 80px;
-    margin-left: var(--space-4);
+    width: 72px;
+    height: 72px;
   }
 
   body {
