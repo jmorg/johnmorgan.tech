@@ -4,9 +4,9 @@
 // TODO: calendar link
 export const CALENDAR_URL = '#todo-calendar-link';
 
-// TODO: domain email address
-export const EMAIL_ADDRESS = '[TODO: domain email address]';
-export const EMAIL_URL = '#todo-domain-email-address'; // becomes `mailto:${EMAIL_ADDRESS}`
+// No mailbox: Squarespace Domains email forwarding (DNS for johnmorgan.tech) routes this to a personal inbox.
+export const EMAIL_ADDRESS = 'john@johnmorgan.tech';
+export const EMAIL_URL = `mailto:${EMAIL_ADDRESS}`;
 
 // TODO: confirm URL; the site currently uses linkedin.com/in/jnmorgan5
 export const LINKEDIN_URL = 'https://linkedin.com/in/jnmorgan5';
