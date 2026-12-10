@@ -2,7 +2,6 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-import CopyEmailButton from '../components/CopyEmailButton.astro';
 import { EMAIL_ADDRESS } from '../data/links';
 
 const offers = [
@@ -14,7 +13,7 @@ const offers = [
   {
     title: 'AI-native engineering audit',
     description:
-      'I look at how your team actually builds today (tooling, workflow, code review, testing, deploys) and leave you with a concrete plan to get real leverage from Cursor, Claude Code and agentic workflows. Then I help you roll it out.',
+      'I look at how your team builds today (tooling, workflow, code review, testing, deploys) and leave you with a plan for getting more out of Cursor, Claude Code and agentic workflows. Then I help you roll it out.',
   },
   {
     title: 'Hiring and engineer assessments',
@@ -45,8 +44,8 @@ const offers = [
       <span class="eyebrow">Fractional CTO &amp; advisory</span>
       <h1>Work with me</h1>
       <p class="lead">
-        I work with founder-led software companies with 2 to 20 engineers that need senior
-        technical leadership but aren't ready for a full-time CTO or VP of Engineering.
+        For founder-led software companies with 2 to 20 engineers that need senior technical
+        leadership before they hire a full-time CTO or VP of Engineering.
       </p>
     </section>
 
@@ -82,9 +81,10 @@ const offers = [
 
     <section>
       <p>
-        If this sounds like your team, email me at {EMAIL_ADDRESS}.
+        To talk about your team, email me at <a href={`mailto:${EMAIL_ADDRESS}`}
+          >{EMAIL_ADDRESS}</a
+        >.
       </p>
-      <CopyEmailButton />
     </section>
   </main>
 

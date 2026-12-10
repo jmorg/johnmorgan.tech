@@ -4,7 +4,6 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { Image } from 'astro:assets';
 import headshot from '../assets/headshot.jpg';
-import CopyEmailButton from '../components/CopyEmailButton.astro';
 ---
 
 <Layout
@@ -39,12 +38,7 @@ import CopyEmailButton from '../components/CopyEmailButton.astro';
         Now I work with founders part-time, as a fractional CTO or advisor, on the problems that
         show up between "a few engineers" and "a real engineering org."
       </p>
-      <CopyEmailButton showAddress />
-
-      <ul class="proof-strip">
-        <li><strong>3 &rarr; 15</strong> engineers built and led</li>
-        <li><strong>Ex-Google</strong> Senior SWE / Tech Lead, Search Ranking</li>
-      </ul>
+      <p><a class="cta" href="/consulting">Work with me</a></p>
     </section>
 
     <section id="philosophy">
@@ -57,8 +51,8 @@ import CopyEmailButton from '../components/CopyEmailButton.astro';
       </p>
       <p>
         The best engineers are the ones who learn fastest, so I care about tight feedback loops
-        and getting the most out of every attempt. That includes AI-native engineering, which I
-        pushed for across ManageXR.
+        and getting the most out of every attempt. That's a big part of why I pushed agentic
+        tools across ManageXR.
       </p>
       <p class="read-more"><a href="/philosophy">Read the full philosophy &rarr;</a></p>
     </section>
@@ -86,10 +80,10 @@ import CopyEmailButton from '../components/CopyEmailButton.astro';
           <span class="entry-meta">2017 – 2021</span>
         </div>
         <p>
-          Led technical direction for a critical Search Ranking backend component and reduced
+          Led technical direction for a Search Ranking backend component and reduced
           recall loss by more than 10% with large-scale ETL and feature engineering. Redesigned the
           deep neural network in the serving path, cutting tail latency by 15ms. Built the testing
-          infrastructure for a major infrastructure redesign.
+          infrastructure for a major redesign.
         </p>
       </div>
 
