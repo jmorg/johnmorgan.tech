@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-import { CALENDAR_URL, EMAIL_URL } from '../data/links';
+import { EMAIL_URL } from '../data/links';
 
 const offers = [
   {
@@ -75,16 +75,13 @@ const offers = [
             that was feasible, functional, and ambitious. A gift to any engineering org.
           </p>
         </blockquote>
-        {/* TODO: Alex's surname */}
-        <figcaption>Alex [TODO: surname], Founder, Prehension AI</figcaption>
+        <figcaption>Alex Bertrand, Founder, Prehension AI</figcaption>
       </figure>
     </section>
 
     <section>
       <p>
-        If this sounds like your team, <a href={CALENDAR_URL}>book a 30-minute intro call</a> or <a
-          href={EMAIL_URL}>send me an email</a
-        >.
+        If this sounds like your team, <a href={EMAIL_URL}>send me an email</a>.
       </p>
     </section>
   </main>

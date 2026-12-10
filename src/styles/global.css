@@ -307,12 +307,6 @@ main > section:first-child {
   text-decoration: none;
 }
 
-.cta-alt {
-  margin-top: var(--space-2);
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
-}
-
 /* Proof strip: three short stats under the homepage intro */
 
 .proof-strip {

@@ -4,7 +4,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { Image } from 'astro:assets';
 import headshot from '../assets/headshot.jpg';
-import { CALENDAR_URL, EMAIL_URL } from '../data/links';
+import { EMAIL_URL } from '../data/links';
 ---
 
 <Layout
@@ -39,8 +39,7 @@ import { CALENDAR_URL, EMAIL_URL } from '../data/links';
         Now I work with founders part-time, as a fractional CTO or advisor, on the problems that
         show up between "a few engineers" and "a real engineering org."
       </p>
-      <a class="cta" href={CALENDAR_URL}>Book a 30-minute intro call &rarr;</a>
-      <p class="cta-alt"><a href={EMAIL_URL}>or email me</a></p>
+      <a class="cta" href={EMAIL_URL}>Email me &rarr;</a>
 
       <ul class="proof-strip">
         <li><strong>3 &rarr; 15</strong> engineers built and led</li>
