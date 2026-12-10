@@ -1,4 +1,4 @@
-// Shared contact links, used by the Home, Work with me, and Contact pages.
+// Shared contact links.
 
 // No mailbox: route this with email forwarding at Squarespace Domains, which hosts DNS for johnmorgan.tech.
 // Until that is set up, mail to this address bounces.

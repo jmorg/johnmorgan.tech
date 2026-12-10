@@ -2,8 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-import CopyEmailButton from '../components/CopyEmailButton.astro';
-import { GITHUB_URL, LINKEDIN_URL } from '../data/links';
+import { EMAIL_ADDRESS, GITHUB_URL, LINKEDIN_URL } from '../data/links';
 
 const links = [
   { label: 'LinkedIn', text: LINKEDIN_URL.replace('https://', ''), href: LINKEDIN_URL },
@@ -28,7 +27,7 @@ const links = [
         <div>
           <dt>Email</dt>
           <dd>
-            <CopyEmailButton variant="link" />
+            <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a>
           </dd>
         </div>
         {

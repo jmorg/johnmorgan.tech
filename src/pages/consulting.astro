@@ -2,7 +2,6 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-import CopyEmailButton from '../components/CopyEmailButton.astro';
 import { EMAIL_ADDRESS } from '../data/links';
 
 const offers = [
@@ -82,9 +81,9 @@ const offers = [
 
     <section>
       <p>
-        If this sounds like your team, email me at {EMAIL_ADDRESS}.
+        To talk about your team, email me at
+        <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a>.
       </p>
-      <CopyEmailButton />
     </section>
   </main>
 
