@@ -4,14 +4,11 @@ interface Props {
 }
 
 const { active = 'home' } = Astro.props;
-
-// The name is the page's h1 only on the homepage; other pages have their own h1.
-const NameTag = active === 'home' ? 'h1' : 'p';
 ---
 
 <header class="site-header">
   <div>
-    <NameTag class="site-name"><a href="/">John Morgan</a></NameTag>
+    <p class="site-name"><a href="/">John Morgan</a></p>
     <p class="role-line">Engineering leader · Fractional CTO</p>
   </div>
   <nav>
