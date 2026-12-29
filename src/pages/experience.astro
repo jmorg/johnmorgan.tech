@@ -18,10 +18,9 @@ const projects = await Promise.all(
 
   <main>
     <section>
-      <span class="eyebrow">Experience</span>
       <h1>Roles &amp; projects</h1>
       <p class="lead">
-        More detail on each role, plus a few projects.
+        Where I've worked, and two projects from ManageXR.
       </p>
     </section>
 
@@ -35,21 +34,19 @@ const projects = await Promise.all(
         </div>
         <p>
           Joined as Lead Backend Engineer and became Head of Engineering, growing the team from 3
-          to 15 engineers. Worked with product and go-to-market teams to plan,
-          architect, and deliver all engineering work, and wrote PRDs for new features.
+          to 15 engineers. Worked with product and go-to-market teams to plan and deliver
+          all engineering work, and wrote PRDs for new features.
         </p>
         <p>
           Led the team's shift to AI-native development with Cursor and Claude Code.
         </p>
         <p>
           Built hiring, onboarding, and management practices from scratch. Owned relationships with
-          key hardware and software partners and worked with Customer Success to work through
-          customer issues. Joined enterprise sales cycles as both engineer and
+          hardware and software partners, and helped Customer Success resolve customer issues. Joined enterprise sales cycles as both engineer and
           head of security, and helped close large deals.
         </p>
         <p>
-          Stayed hands-on throughout: I built backend and Android systems and full-stack features
-          myself.
+          I also built backend and Android systems and full-stack features myself.
         </p>
         <ul class="stack-list">
           <li>TypeScript</li>
@@ -113,7 +110,7 @@ const projects = await Promise.all(
             </div>
             <project.Content />
             <ul class="stack-list">
-              {project.data.stack.map((tech: string) => (
+              {project.data.stack.map((tech) => (
                 <li>{tech}</li>
               ))}
             </ul>

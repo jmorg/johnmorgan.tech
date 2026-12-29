@@ -14,17 +14,16 @@ import { offers } from '../data/offers';
 
   <main>
     <section>
-      <span class="eyebrow">Fractional CTO &amp; advisory</span>
       <h1>Work with me</h1>
       <p class="lead">
-        For founder-led software companies with 2 to 20 engineers that need senior technical
-        leadership before they hire a full-time CTO or VP of Engineering.
+        Part-time technical leadership for software companies with 2 to 20 engineers, before you
+        hire a full-time CTO or VP of Engineering.
       </p>
       <p>Email me at <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a>.</p>
     </section>
 
     <section>
-      <h2>How I can help</h2>
+      <h2>Services</h2>
       {
         offers.map((offer) => (
           <div class="entry" id={offer.slug}>
