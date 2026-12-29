@@ -1,0 +1,19 @@
+---
+// One role, project or service. The "margin" slot sits beside the text on desktop. On phones it
+// follows the text, or the title when `dated` (its first line is then a date).
+interface Props {
+  title: string;
+  id?: string;
+  dated?: boolean;
+}
+
+const { title, id, dated = false } = Astro.props;
+---
+
+<article class:list={['entry columns', { dated }]} id={id}>
+  <div class="entry-body">
+    <h3>{title}</h3>
+    <slot />
+  </div>
+  <div class="entry-notes"><slot name="margin" /></div>
+</article>

@@ -6,10 +6,11 @@ interface Props {
 const { active = 'home' } = Astro.props;
 ---
 
-<header class="site-header">
+<header class="site-header columns">
   <div>
     <p class="site-name"><a href="/">John Morgan</a></p>
-    <p class="role-line">Engineering leader · Fractional CTO</p>
+    {/* The homepage gives the role in its From line. */}
+    {active !== 'home' && <p class="role-line">Engineering leader · Fractional CTO</p>}
   </div>
   <nav>
     <a href="/philosophy" aria-current={active === 'philosophy' ? 'page' : undefined}>Philosophy</a>

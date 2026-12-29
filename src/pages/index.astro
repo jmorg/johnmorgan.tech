@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import Section from '../components/Section.astro';
 import { Image } from 'astro:assets';
 import headshot from '../assets/headshot.jpg';
 import { offers } from '../data/offers';
@@ -21,32 +22,36 @@ const results = [
   <SiteHeader active="home" />
 
   <main>
-    <section id="intro">
-      <div class="intro-head">
-        <div>
-          <h1>From a few engineers to a real engineering org</h1>
-          <p class="lead">
-            I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help
-            your team become an AI-native team that ships, and I build the engineering org around
-            it as the company grows.
-          </p>
-        </div>
-        <Image
-          src={headshot}
-          alt="John Morgan"
-          class="headshot"
-          width={112}
-          height={112}
-          densities={[1, 2]}
-          loading="eager"
-        />
+    <header class="memo columns">
+      <div class="memo-to">
+        <p class="memo-label">To</p>
+        <p>Founders with 2 to 20 engineers</p>
       </div>
-      <p><a class="cta" href="/consulting">Work with me</a></p>
-    </section>
+      <div class="memo-from">
+        <p class="memo-label">From</p>
+        <p class="memo-from-value">John Morgan <span>Engineering leader · Fractional CTO</span></p>
+      </div>
+      <p class="memo-label memo-re">Re</p>
+      <h1>From a few engineers to a real engineering org</h1>
+      <p class="lead">
+        I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help
+        your team become an AI-native team that ships, and I build the engineering org around
+        it as the company grows.
+      </p>
+      <p class="memo-action"><a class="cta" href="/consulting">Work with me</a></p>
+      <Image
+        src={headshot}
+        alt="John Morgan"
+        class="headshot"
+        width={84}
+        height={84}
+        densities={[1, 2]}
+        loading="eager"
+      />
+    </header>
 
-    <section id="results">
-      <h2>What I did at ManageXR</h2>
-      <dl class="figures">
+    <Section title="What I did at ManageXR" id="results">
+      <dl class="rows results">
         {
           results.map((result) => (
             <div>
@@ -68,37 +73,42 @@ const results = [
           rel="noopener">Faebriel</a
         >.
       </p>
-    </section>
+    </Section>
 
-    <section id="services">
-      <h2>When to call me</h2>
-      <ul class="situations">
-        {
-          offers.map((offer) => (
-            <li>
-              <a href={`/consulting#${offer.slug}`}>{offer.situation}</a>
-              <span>{offer.title}</span>
-            </li>
-          ))
-        }
-      </ul>
-    </section>
+    <Section title="When to call me" id="services">
+      <table class="decisions">
+        <thead>
+          <tr>
+            <th scope="col">Your situation</th>
+            <th scope="col">How I'd help</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            offers.map((offer) => (
+              <tr>
+                <th scope="row">
+                  <a href={`/consulting#${offer.slug}`}>{offer.situation}</a>
+                </th>
+                <td>{offer.title}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </Section>
 
-    <section id="testimonial">
-      <figure class="testimonial">
-        <blockquote>
-          <p>
-            John is that rare blend of S-tier engineer, excellent communicator, and product leader
-            all rolled into one.
-          </p>
-        </blockquote>
-        <figcaption>Alex Bertrand, Founder, Prehension AI</figcaption>
-      </figure>
-    </section>
+    <figure class="testimonial columns" id="testimonial">
+      <blockquote>
+        <p>
+          John is that rare blend of <span class="nowrap">S-tier</span> engineer, excellent communicator, and product leader
+          all rolled into one.
+        </p>
+      </blockquote>
+      <figcaption>Alex Bertrand, Founder, Prehension AI</figcaption>
+    </figure>
 
-    <section id="philosophy">
-      <span class="eyebrow">Philosophy</span>
-      <h2>How I think about engineering</h2>
+    <Section title="How I think about engineering" id="philosophy">
       <p>
         Excellent engineering depends on excellent communication. I write things down, make sure
         the reasons behind decisions are documented, and care more about building the right thing
@@ -109,30 +119,27 @@ const results = [
         and getting the most out of every attempt. That's a big part of why I pushed agentic
         tools across ManageXR.
       </p>
-      <p class="read-more"><a href="/philosophy">Read the full philosophy &rarr;</a></p>
-    </section>
+      <p><a href="/philosophy">Read the full philosophy &rarr;</a></p>
+    </Section>
 
-    <section id="experience">
-      <span class="eyebrow">Experience</span>
-      <h2>Work &amp; education</h2>
-
-      <ul class="role-list">
+    <Section title="Work & education" id="experience">
+      <ul class="rows roles">
         <li>
           <span>ManageXR · Head of Engineering</span>
-          <span class="entry-meta">Oct 2021 – May 2026</span>
+          <span class="meta">Oct 2021 – May 2026</span>
         </li>
         <li>
           <span>Google · Senior Software Engineer, Tech Lead</span>
-          <span class="entry-meta">2017 – 2021</span>
+          <span class="meta">2017 – 2021</span>
         </li>
         <li>
           <span>Stanford University · B.S. Computer Science</span>
-          <span class="entry-meta">Class of 2017</span>
+          <span class="meta">Class of 2017</span>
         </li>
       </ul>
 
-      <p class="read-more"><a href="/experience">See full experience and projects &rarr;</a></p>
-    </section>
+      <p><a href="/experience">See full experience and projects &rarr;</a></p>
+    </Section>
   </main>
 
   <SiteFooter showHobbies />

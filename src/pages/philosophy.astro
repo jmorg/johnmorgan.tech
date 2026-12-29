@@ -2,6 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import PageHead from '../components/PageHead.astro';
+import Section from '../components/Section.astro';
 ---
 
 <Layout
@@ -11,16 +13,11 @@ import SiteFooter from '../components/SiteFooter.astro';
   <SiteHeader active="philosophy" />
 
   <main>
-    <section>
-      <span class="eyebrow">Philosophy</span>
-      <h1>How I think about engineering</h1>
-      <p class="lead">
-        These are the principles I've shared with teams I've led.
-      </p>
-    </section>
+    <PageHead label="Philosophy" title="How I think about engineering">
+      These are the principles I've shared with teams I've led.
+    </PageHead>
 
-    <section>
-      <h2>Engineering is communication</h2>
+    <Section title="Engineering is communication">
       <p>
         Excellent software engineering depends on excellent communication. I believe in writing
         things down and in async cultures. A doc anyone can read later beats a conversation only
@@ -31,20 +28,18 @@ import SiteFooter from '../components/SiteFooter.astro';
         and "ask whoever wrote it" doesn't scale. The reasoning belongs in the PR, the design doc,
         or a comment next to the code, where the next person can find it.
       </p>
-    </section>
+    </Section>
 
-    <section>
-      <h2>Build the right thing</h2>
+    <Section title="Build the right thing">
       <p>
         The hard part of engineering is usually deciding what to build. The most technically
         complex solution is rarely the goal. Getting it right takes context: understanding what
         is needed, how you'll maintain it, and how you'll explain your decisions to the
         people who come after you.
       </p>
-    </section>
+    </Section>
 
-    <section>
-      <h2>Learn fast, and learn from every attempt</h2>
+    <Section title="Learn fast, and learn from every attempt">
       <p>
         The best engineers are the ones who are best at learning. The faster you learn, the
         faster you improve and the more you can take on.
@@ -54,19 +49,17 @@ import SiteFooter from '../components/SiteFooter.astro';
         much as possible out of each attempt: know what you're trying to find out, see the result
         quickly, and understand why it came out that way before you try again.
       </p>
-    </section>
+    </Section>
 
-    <section>
-      <h2>Assume positive intent</h2>
+    <Section title="Assume positive intent">
       <p>
         I take people at their best. Part of my job is figuring out what each person is good at
         and how to work well with them. People make mistakes, and that's expected. We're all
         meatbags getting in the way of computers that would otherwise do exactly what we need.
       </p>
-    </section>
+    </Section>
 
-    <section>
-      <h2>Unblock yourself</h2>
+    <Section title="Unblock yourself">
       <p>
         Treat other people's time as expensive. I learned this early, working with a brilliant
         senior engineer who only had time for questions that were sharp and clearly worth it.
@@ -78,10 +71,9 @@ import SiteFooter from '../components/SiteFooter.astro';
         Some things deserve an immediate ask: a production outage, a hard block on someone else's
         work, or a real chance to learn from someone.
       </p>
-    </section>
+    </Section>
 
-    <section>
-      <h2>AI-native engineering</h2>
+    <Section title="AI-native engineering">
       <p>
         The profession is changing, and learning to build with AI is part of the job now. At
         ManageXR I pushed AI-native engineering across the company: introducing engineers to
@@ -93,7 +85,7 @@ import SiteFooter from '../components/SiteFooter.astro';
         own work, clear limits on what they're allowed to touch, and documentation the team
         updates when something goes wrong.
       </p>
-    </section>
+    </Section>
   </main>
 
   <SiteFooter />

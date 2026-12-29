@@ -1,0 +1,17 @@
+---
+// Top of every page but the homepage: what the page is in the margin, then title and lead.
+interface Props {
+  label: string;
+  title: string;
+}
+
+const { label, title } = Astro.props;
+---
+
+<header class="page-head columns">
+  <p class="margin">{label}</p>
+  <div>
+    <h1>{title}</h1>
+    <p class="lead"><slot /></p>
+  </div>
+</header>

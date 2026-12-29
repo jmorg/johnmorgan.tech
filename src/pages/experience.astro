@@ -2,6 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import Entry from '../components/Entry.astro';
+import PageHead from '../components/PageHead.astro';
 import { getCollection, render } from 'astro:content';
 
 const projectsRaw = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
@@ -17,22 +19,24 @@ const projects = await Promise.all(
   <SiteHeader active="experience" />
 
   <main>
-    <section>
-      <span class="eyebrow">Experience</span>
-      <h1>Roles &amp; projects</h1>
-      <p class="lead">
-        More detail on each role, plus a few projects.
-      </p>
-    </section>
+    <PageHead label="Experience" title="Roles & projects">
+      More detail on each role, plus a few projects.
+    </PageHead>
 
-    <section>
+    <section class="section-entries">
       <h2>Work &amp; education</h2>
 
-      <div class="entry">
-        <div class="entry-head">
-          <h3>ManageXR · Head of Engineering</h3>
-          <span class="entry-meta">Oct 2021 – May 2026</span>
-        </div>
+      <Entry dated title="ManageXR · Head of Engineering">
+        <Fragment slot="margin">
+          <p>Oct 2021 – May 2026</p>
+          <ul class="stack-list">
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>Android</li>
+            <li>Kotlin</li>
+            <li>GCP</li>
+          </ul>
+        </Fragment>
         <p>
           Joined as Lead Backend Engineer and became Head of Engineering, growing the team from 3
           to 15 engineers. Worked with product and go-to-market teams to plan,
@@ -51,20 +55,18 @@ const projects = await Promise.all(
           Stayed hands-on throughout: I built backend and Android systems and full-stack features
           myself.
         </p>
-        <ul class="stack-list">
-          <li>TypeScript</li>
-          <li>Node.js</li>
-          <li>Android</li>
-          <li>Kotlin</li>
-          <li>GCP</li>
-        </ul>
-      </div>
+      </Entry>
 
-      <div class="entry">
-        <div class="entry-head">
-          <h3>Google · Senior Software Engineer, Tech Lead</h3>
-          <span class="entry-meta">2017 – 2021</span>
-        </div>
+      <Entry dated title="Google · Senior Software Engineer, Tech Lead">
+        <Fragment slot="margin">
+          <p>2017 – 2021</p>
+          <ul class="stack-list">
+            <li>Machine Learning</li>
+            <li>TensorFlow</li>
+            <li>ETL</li>
+            <li>C++</li>
+          </ul>
+        </Fragment>
         <p>
           Led technical direction for a component of the Search Ranking backend. Reduced
           recall loss by more than 10% through large-scale ETL pipelines, feature engineering, and
@@ -82,42 +84,34 @@ const projects = await Promise.all(
           project with the TensorFlow Object Detection team using CNNs to identify tree species in
           major cities from satellite and street-level imagery.
         </p>
-        <ul class="stack-list">
-          <li>Machine Learning</li>
-          <li>TensorFlow</li>
-          <li>ETL</li>
-          <li>C++</li>
-        </ul>
-      </div>
+      </Entry>
 
-      <div class="entry">
-        <div class="entry-head">
-          <h3>Stanford University · B.S. Computer Science</h3>
-          <span class="entry-meta">Class of 2017</span>
-        </div>
+      <Entry dated title="Stanford University · B.S. Computer Science">
+        <Fragment slot="margin">
+          <p>Class of 2017</p>
+        </Fragment>
         <p>
           Human-Computer Interaction track. 1st place, CS Department Software Fair 2017, for
           disaster response software. Stanford Debate Society member 2013–2017, captain 2014–2016.
         </p>
-      </div>
+      </Entry>
     </section>
 
-    <section>
+    <section class="section-entries">
       <h2>Projects</h2>
       {
         projects.map((project) => (
-          <div class="entry">
-            <div class="entry-head">
-              <h3>{project.data.title}</h3>
-              <span class="entry-meta">{project.data.period}</span>
-            </div>
+          <Entry dated title={project.data.title}>
+            <Fragment slot="margin">
+              <p>{project.data.period}</p>
+              <ul class="stack-list">
+                {project.data.stack.map((tech: string) => (
+                  <li>{tech}</li>
+                ))}
+              </ul>
+            </Fragment>
             <project.Content />
-            <ul class="stack-list">
-              {project.data.stack.map((tech: string) => (
-                <li>{tech}</li>
-              ))}
-            </ul>
-          </div>
+          </Entry>
         ))
       }
     </section>

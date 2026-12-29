@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import Entry from '../components/Entry.astro';
+import PageHead from '../components/PageHead.astro';
+import Section from '../components/Section.astro';
 import { EMAIL_ADDRESS } from '../data/links';
 import { offers } from '../data/offers';
 ---
@@ -13,24 +16,19 @@ import { offers } from '../data/offers';
   <SiteHeader active="consulting" />
 
   <main>
-    <section>
-      <span class="eyebrow">Fractional CTO &amp; advisory</span>
-      <h1>Work with me</h1>
-      <p class="lead">
-        For founder-led software companies with 2 to 20 engineers that need senior technical
-        leadership before they hire a full-time CTO or VP of Engineering.
-      </p>
-    </section>
+    <PageHead label="Fractional CTO & advisory" title="Work with me">
+      For founder-led software companies with 2 to 20 engineers that need senior technical
+      leadership before they hire a full-time CTO or VP of Engineering.
+    </PageHead>
 
-    <section>
+    <section class="section-entries">
       <h2>How I can help</h2>
       {
         offers.map((offer) => (
-          <div class="entry" id={offer.slug}>
-            <h3>{offer.situation}</h3>
+          <Entry title={offer.situation} id={offer.slug}>
             <p class="offer-name">{offer.title}</p>
             <p>{offer.description}</p>
-            <dl class="terms">
+            <dl class="terms" slot="margin">
               <div>
                 <dt>Time</dt>
                 <dd>{offer.time}</dd>
@@ -40,13 +38,12 @@ import { offers } from '../data/offers';
                 <dd>{offer.outcome}</dd>
               </div>
             </dl>
-          </div>
+          </Entry>
         ))
       }
     </section>
 
-    <section>
-      <h2>How it starts</h2>
+    <Section title="How it starts">
       <ol class="steps">
         <li>You email me a few lines about your team and what's going on.</li>
         <li>We talk for 30 minutes, for free. If I'm not the right person, I'll say so.</li>
@@ -58,10 +55,9 @@ import { offers } from '../data/offers';
         >
       </p>
       <p class="address">{EMAIL_ADDRESS}</p>
-    </section>
+    </Section>
 
-    <section>
-      <h2>What people say</h2>
+    <Section title="What people say">
       <figure class="testimonial">
         <blockquote>
           <p>
@@ -74,7 +70,7 @@ import { offers } from '../data/offers';
         </blockquote>
         <figcaption>Alex Bertrand, Founder, Prehension AI</figcaption>
       </figure>
-    </section>
+    </Section>
   </main>
 
   <SiteFooter />
