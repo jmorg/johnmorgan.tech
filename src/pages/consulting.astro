@@ -3,34 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { EMAIL_ADDRESS } from '../data/links';
-
-const offers = [
-  {
-    title: 'Fractional CTO',
-    description:
-      'Ongoing part-time technical leadership: architecture and roadmap decisions, running the engineering team, hiring, and being the technical voice with your investors and biggest customers.',
-  },
-  {
-    title: 'AI-native engineering audit',
-    description:
-      'I look at how your team builds today (tooling, workflow, code review, testing, deploys) and leave you with a plan for getting more out of Cursor, Claude Code and agentic workflows. Then I help you roll it out.',
-  },
-  {
-    title: 'Hiring and engineer assessments',
-    description:
-      'I design your engineering hiring loop and leveling, or run independent, evidence-based assessments of candidates and existing engineers through code review, live working sessions and a written rubric.',
-  },
-  {
-    title: 'Technical due diligence',
-    description:
-      "For investors and acquirers: a fast, independent read on a company's codebase, architecture, team and technical risk.",
-  },
-  {
-    title: 'SOC 2 readiness and engineering partnership',
-    description:
-      "When enterprise customers start asking for SOC 2, I partner with your team to get there without slowing product work: gap assessment, building the controls into how engineering already works, and support through the audit. I've taken a company through SOC 2 Type II and ISO 27001 certification and annual re-certification.",
-  },
-];
+import { offers } from '../data/offers';
 ---
 
 <Layout
@@ -53,7 +26,7 @@ const offers = [
       <h2>How I can help</h2>
       {
         offers.map((offer) => (
-          <div class="entry">
+          <div class="entry" id={offer.slug}>
             <div class="entry-head">
               <h3>{offer.title}</h3>
             </div>

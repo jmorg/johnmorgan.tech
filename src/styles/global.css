@@ -328,6 +328,28 @@ main > section:first-child {
   border: 1px solid var(--border);
 }
 
+/* Homepage situations: the reader's problem, then the service that answers it */
+
+.situations {
+  list-style: none;
+  padding: 0;
+}
+
+.situations li {
+  margin: 0;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border);
+}
+
+.situations li:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.situations span {
+  display: block;
+  font-size: var(--text-sm);
+}
+
 /* Homepage roles: one line each, details on /experience */
 
 .role-list {
@@ -351,7 +373,7 @@ main > section:first-child {
   border-bottom: 1px solid var(--border);
 }
 
-/* Testimonial quote on /consulting */
+/* Testimonial quote on the homepage and /consulting */
 
 .testimonial {
   margin: 0;

@@ -4,11 +4,12 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import { Image } from 'astro:assets';
 import headshot from '../assets/headshot.jpg';
+import { offers } from '../data/offers';
 ---
 
 <Layout
   title="John Morgan"
-  description="Fractional CTO for founder-led software teams. I help small engineering teams become AI-native teams that ship."
+  description="Fractional CTO for founder-led software companies with 2 to 20 engineers. I help small engineering teams become AI-native teams that ship."
 >
   <SiteHeader active="home" />
 
@@ -16,10 +17,11 @@ import headshot from '../assets/headshot.jpg';
     <section id="intro">
       <div class="intro-head">
         <div>
-          <h1>Fractional CTO for founder-led software teams</h1>
+          <h1>From a few engineers to a real engineering org</h1>
           <p class="lead">
-            I help small engineering teams become AI-native teams that ship, and I build the
-            engineering org around them as the company grows.
+            I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help
+            your team become an AI-native team that ships, and I build the engineering org around
+            it as the company grows.
           </p>
         </div>
         <Image
@@ -39,11 +41,39 @@ import headshot from '../assets/headshot.jpg';
         Senior Software Engineer and Tech Lead.
       </p>
       <p>
-        Now I work with founders part-time, as a fractional CTO or advisor, on the problems that
-        show up between "a few engineers" and "a real engineering org." I also build small
-        products at <a href="https://faebriel.com" target="_blank" rel="noopener">Faebriel</a>.
+        Now I work with founders part-time. I also build small products at <a
+          href="https://faebriel.com"
+          target="_blank"
+          rel="noopener">Faebriel</a
+        >.
       </p>
       <p><a class="cta" href="/consulting">Work with me</a></p>
+    </section>
+
+    <section id="services">
+      <h2>When to call me</h2>
+      <ul class="situations">
+        {
+          offers.map((offer) => (
+            <li>
+              <a href={`/consulting#${offer.slug}`}>{offer.situation}</a>
+              <span>{offer.title}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section id="testimonial">
+      <figure class="testimonial">
+        <blockquote>
+          <p>
+            John is that rare blend of S-tier engineer, excellent communicator, and product leader
+            all rolled into one.
+          </p>
+        </blockquote>
+        <figcaption>Alex Bertrand, Founder, Prehension AI</figcaption>
+      </figure>
     </section>
 
     <section id="philosophy">
