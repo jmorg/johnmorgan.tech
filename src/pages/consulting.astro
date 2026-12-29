@@ -27,13 +27,37 @@ import { offers } from '../data/offers';
       {
         offers.map((offer) => (
           <div class="entry" id={offer.slug}>
-            <div class="entry-head">
-              <h3>{offer.title}</h3>
-            </div>
+            <h3>{offer.situation}</h3>
+            <p class="offer-name">{offer.title}</p>
             <p>{offer.description}</p>
+            <dl class="terms">
+              <div>
+                <dt>Time</dt>
+                <dd>{offer.time}</dd>
+              </div>
+              <div>
+                <dt>You end up with</dt>
+                <dd>{offer.outcome}</dd>
+              </div>
+            </dl>
           </div>
         ))
       }
+    </section>
+
+    <section>
+      <h2>How it starts</h2>
+      <ol class="steps">
+        <li>You email me a few lines about your team and what's going on.</li>
+        <li>We talk for 30 minutes, for free. If I'm not the right person, I'll say so.</li>
+        <li>I send a short written proposal: what I'd do first, how long it takes and what it costs.</li>
+      </ol>
+      <p>
+        <a class="cta" href={`mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent('Our engineering team')}`}
+          >Email me about your team</a
+        >
+      </p>
+      <p class="address">{EMAIL_ADDRESS}</p>
     </section>
 
     <section>
@@ -50,14 +74,6 @@ import { offers } from '../data/offers';
         </blockquote>
         <figcaption>Alex Bertrand, Founder, Prehension AI</figcaption>
       </figure>
-    </section>
-
-    <section>
-      <p>
-        To talk about your team, email me at <a href={`mailto:${EMAIL_ADDRESS}`}
-          >{EMAIL_ADDRESS}</a
-        >.
-      </p>
     </section>
   </main>
 

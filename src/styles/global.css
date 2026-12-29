@@ -400,6 +400,47 @@ main > section:first-child {
   border-bottom: 1px solid var(--border);
 }
 
+/* Services on /consulting: situation, service name, then terms */
+
+.offer-name {
+  margin: var(--space-1) 0 var(--space-3);
+  color: var(--accent);
+  font-size: var(--text-sm);
+}
+
+.terms {
+  margin: 0;
+}
+
+.terms > div {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: var(--space-1) var(--space-4);
+}
+
+.terms > div + div {
+  margin-top: var(--space-2);
+}
+
+.terms dt {
+  color: var(--fg-dimmer);
+}
+
+.terms dd {
+  margin: 0;
+  color: var(--fg);
+}
+
+.steps {
+  margin: 0 0 var(--space-6);
+  padding-left: 1.4em;
+  color: var(--fg-dim);
+}
+
+.address {
+  font-size: var(--text-sm);
+}
+
 /* Testimonial quote on the homepage and /consulting */
 
 .testimonial {
@@ -424,6 +465,10 @@ main > section:first-child {
 }
 
 @media (max-width: 480px) {
+  .terms > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .headshot {
     width: 72px;
     height: 72px;
