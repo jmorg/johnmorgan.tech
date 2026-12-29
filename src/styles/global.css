@@ -341,6 +341,11 @@ section > .contact-list {
 
 /* Homepage intro: headshot beside the title, lead and button */
 
+/* Text after a page lead stays in the lead's column */
+.lead + p {
+  grid-column: 1 / -1;
+}
+
 main > .intro {
   grid-template-columns: minmax(0, 1fr) auto;
 }
