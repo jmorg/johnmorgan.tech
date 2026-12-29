@@ -21,30 +21,25 @@ const results = [
   <SiteHeader active="home" />
 
   <main>
-    <section id="intro">
-      <div class="intro-head">
-        <div>
-          <h1>From a few engineers to a real engineering org</h1>
-          <p class="lead">
-            I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help
-            your team become an AI-native team that ships, and I build the engineering org around
-            it as the company grows.
-          </p>
-        </div>
-        <Image
-          src={headshot}
-          alt="John Morgan"
-          class="headshot"
-          width={112}
-          height={112}
-          densities={[1, 2]}
-          loading="eager"
-        />
-      </div>
+    <section id="intro" class="intro">
+      <h1>From a few engineers to a real engineering org</h1>
+      <p class="lead">
+        I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help
+        your team become an AI-native team that ships, and I build the engineering org around
+        it as the company grows.
+      </p>
       <p><a class="cta" href="/consulting">Work with me</a></p>
+      <Image
+        src={headshot}
+        alt="John Morgan"
+        class="headshot"
+        width={200}
+        height={200}
+        loading="eager"
+      />
     </section>
 
-    <section id="results">
+    <section id="results" class="results">
       <h2>What I did at ManageXR</h2>
       <dl class="figures">
         {
@@ -85,7 +80,7 @@ const results = [
     </section>
 
     <section id="testimonial">
-      <figure class="testimonial">
+      <figure class="testimonial testimonial-large">
         <blockquote>
           <p>
             John is that rare blend of S-tier engineer, excellent communicator, and product leader
@@ -97,8 +92,10 @@ const results = [
     </section>
 
     <section id="philosophy">
-      <span class="eyebrow">Philosophy</span>
-      <h2>How I think about engineering</h2>
+      <div class="section-head">
+        <span class="eyebrow">Philosophy</span>
+        <h2>How I think about engineering</h2>
+      </div>
       <p>
         Excellent engineering depends on excellent communication. I write things down, make sure
         the reasons behind decisions are documented, and care more about building the right thing
@@ -113,8 +110,10 @@ const results = [
     </section>
 
     <section id="experience">
-      <span class="eyebrow">Experience</span>
-      <h2>Work &amp; education</h2>
+      <div class="section-head">
+        <span class="eyebrow">Experience</span>
+        <h2>Work &amp; education</h2>
+      </div>
 
       <ul class="role-list">
         <li>
