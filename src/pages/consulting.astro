@@ -49,16 +49,10 @@ import { offers } from '../data/offers';
     <section>
       <h2>How it starts</h2>
       <ol class="steps">
-        <li>You email me a few lines about your team and what's going on.</li>
+        <li>You email me at <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a> with a few lines about your team and what's going on.</li>
         <li>We talk for 30 minutes, for free. If I'm not the right person, I'll say so.</li>
         <li>I send a short written proposal: what I'd do first, how long it takes and what it costs.</li>
       </ol>
-      <p>
-        <a class="cta" href={`mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent('Our engineering team')}`}
-          >Email me about your team</a
-        >
-      </p>
-      <p class="address">{EMAIL_ADDRESS}</p>
     </section>
 
     <section>

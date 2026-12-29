@@ -410,10 +410,6 @@ main > section:first-child {
   color: var(--fg-dim);
 }
 
-.address {
-  font-size: var(--text-sm);
-}
-
 /* Testimonial quote on the homepage and /consulting */
 
 .testimonial {
