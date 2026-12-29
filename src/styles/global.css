@@ -328,33 +328,6 @@ main > section:first-child {
   border: 1px solid var(--border);
 }
 
-/* Homepage results: figure above its label */
-
-.figures {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-6);
-  margin: 0 0 var(--space-6);
-}
-
-.figures > div {
-  display: flex;
-  flex-direction: column-reverse;
-  justify-content: flex-end;
-}
-
-.figures dt {
-  color: var(--fg-dim);
-  font-size: var(--text-sm);
-}
-
-.figures dd {
-  margin: 0;
-  color: var(--fg);
-  font-size: var(--text-xl);
-  font-weight: 700;
-}
-
 /* Homepage situations: the reader's problem, then the service that answers it */
 
 .situations {
