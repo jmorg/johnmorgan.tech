@@ -27,9 +27,9 @@ import { offers } from '../data/offers';
       {
         offers.map((offer) => (
           <Entry title={offer.situation} id={offer.slug}>
-            <p class="offer-name">{offer.title}</p>
+            <p class="offer-name" slot="margin">{offer.title}</p>
             <p>{offer.description}</p>
-            <dl class="terms" slot="margin">
+            <dl class="terms">
               <div>
                 <dt>Time</dt>
                 <dd>{offer.time}</dd>

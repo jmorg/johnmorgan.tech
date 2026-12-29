@@ -26,7 +26,7 @@ const projects = await Promise.all(
     <section class="section-entries">
       <h2>Work &amp; education</h2>
 
-      <Entry dated title="ManageXR · Head of Engineering">
+      <Entry title="ManageXR · Head of Engineering">
         <Fragment slot="margin">
           <p>Oct 2021 – May 2026</p>
           <ul class="stack-list">
@@ -57,7 +57,7 @@ const projects = await Promise.all(
         </p>
       </Entry>
 
-      <Entry dated title="Google · Senior Software Engineer, Tech Lead">
+      <Entry title="Google · Senior Software Engineer, Tech Lead">
         <Fragment slot="margin">
           <p>2017 – 2021</p>
           <ul class="stack-list">
@@ -86,7 +86,7 @@ const projects = await Promise.all(
         </p>
       </Entry>
 
-      <Entry dated title="Stanford University · B.S. Computer Science">
+      <Entry title="Stanford University · B.S. Computer Science">
         <Fragment slot="margin">
           <p>Class of 2017</p>
         </Fragment>
@@ -101,7 +101,7 @@ const projects = await Promise.all(
       <h2>Projects</h2>
       {
         projects.map((project) => (
-          <Entry dated title={project.data.title}>
+          <Entry title={project.data.title}>
             <Fragment slot="margin">
               <p>{project.data.period}</p>
               <ul class="stack-list">

@@ -408,7 +408,7 @@ main {
   text-wrap: balance;
 }
 
-/* Entries: roles, projects, services, with dates or terms in the margin */
+/* Entries: roles, projects, services, with dates or the service name in the margin */
 
 .section-entries {
   margin-top: var(--space-16);
@@ -443,11 +443,6 @@ main {
   margin-bottom: var(--space-3);
 }
 
-.offer-name {
-  margin: calc(-1 * var(--space-2)) 0 var(--space-3);
-  color: var(--ink-soft);
-}
-
 .terms {
   margin: 0;
 }
@@ -458,10 +453,18 @@ main {
 
 .terms dd {
   margin: 0;
+  font-weight: 500;
+}
+
+.terms > div {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  max-width: var(--measure);
+  column-gap: var(--space-4);
 }
 
 .terms > div + div {
-  margin-top: var(--space-3);
+  margin-top: var(--space-2);
 }
 
 .entry-notes p {
@@ -633,6 +636,10 @@ main {
     padding: 0;
   }
 
+  .memo-from-value {
+    padding-right: 60px;
+  }
+
   .memo .memo-re {
     margin-top: var(--space-3);
     padding: 0;
@@ -648,12 +655,13 @@ main {
   }
 
   .memo .memo-action {
-    grid-area: 6 / 1 / auto / 3;
+    grid-column: 1 / -1;
   }
 
   .headshot {
-    grid-area: 6 / 3;
-    margin-top: var(--space-4);
+    grid-area: 2 / 3;
+    width: 48px;
+    height: 48px;
   }
 
   .rows > * {
@@ -686,26 +694,26 @@ main {
     grid-area: auto;
   }
 
-  .entry-notes {
-    padding-top: var(--space-4);
-  }
-
-  .dated .entry-body {
+  .entry-body {
     display: contents;
   }
 
-  .dated h3 {
+  .entry h3 {
     order: -2;
     margin-bottom: var(--space-1);
   }
 
-  .dated .entry-notes {
+  .entry-notes {
     order: -1;
     padding: 0 0 var(--space-3);
   }
 
-  .dated .stack-list {
+  .stack-list {
     margin-top: 0;
+  }
+
+  .terms > div {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .testimonial.columns figcaption {
