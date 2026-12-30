@@ -18,49 +18,49 @@ export const offers: Offer[] = [
     title: 'Fractional CTO',
     situation: 'You need a senior technical leader, but not a full-time one yet',
     description:
-      'Ongoing part-time technical leadership: architecture and roadmap decisions, running the engineering team, hiring, and being the technical voice with your investors and biggest customers.',
+      'I run your engineering team part-time: architecture, roadmap, hiring, and answering technical questions from investors and your biggest customers.',
     time: '1 to 2 days a week. Three months to start, then month to month.',
     outcome:
-      'A technical roadmap you can show investors, a team that ships without you in every decision, and a plan for the full-time hire.',
+      "A roadmap you can show investors, a team that doesn't need you in every decision, and a plan for the full-time hire.",
   },
   {
     slug: 'ai-native-audit',
     title: 'AI-native engineering audit',
     situation: "Your engineers have AI tools, but the team isn't shipping much faster",
     description:
-      'I look at how your team builds today (tooling, workflow, code review, testing, deploys) and leave you with a plan for getting more out of Cursor, Claude Code and agentic workflows. If you want, I help you roll it out.',
-    time: 'Two weeks, fixed scope. Rollout help is separate and optional.',
+      'I look at how your team writes, tests, reviews and deploys code today, and where Cursor, Claude Code and agentic workflows would speed it up.',
+    time: 'Two weeks, fixed scope. Help with the rollout is separate.',
     outcome:
-      'A written plan, ranked by effort and payoff, covering what to change in tooling, tests, review and deploys.',
+      'A written list of what to change, ranked by effort and payoff.',
   },
   {
     slug: 'hiring',
     title: 'Hiring and engineer assessments',
     situation: "You're hiring engineers and aren't sure how to judge them",
     description:
-      'I design your engineering hiring loop and leveling, or run independent, evidence-based assessments of candidates and existing engineers through code review, live working sessions and a written rubric.',
-    time: 'One to two weeks to design a loop. Assessments are priced per engineer.',
+      'I design how you interview and level engineers. Or I assess candidates and current engineers for you, using code review, live working sessions and a written rubric.',
+    time: 'One to two weeks to design an interview loop. Assessments are priced per engineer.',
     outcome:
-      'A hiring loop, levels and scorecards your team can run without me, or a written assessment with the evidence behind it.',
+      'An interview loop, levels and scorecards your team can run without me, or a written assessment of each engineer.',
   },
   {
     slug: 'due-diligence',
     title: 'Technical due diligence',
     situation: "You're investing in or buying a software company",
     description:
-      "For investors and acquirers: a fast, independent read on a company's codebase, architecture, team and technical risk.",
+      "I look at the company's code, architecture and team, and tell you what the technical risks are before you commit.",
     time: 'About one week from getting access.',
     outcome:
-      'A written report on code, architecture, team and risk, and a call to go through it.',
+      'A written report, and a call to go through it.',
   },
   {
     slug: 'soc-2',
-    title: 'SOC 2 readiness and engineering partnership',
+    title: 'SOC 2 readiness',
     situation: 'An enterprise customer is asking for SOC 2',
     description:
-      "I partner with your team to get there without slowing product work: gap assessment, building the controls into how engineering already works, and support through the audit. I've taken a company through SOC 2 Type II and ISO 27001 certification and annual re-certification.",
+      'I find the gaps, build the controls into how your engineers already work, and stay through the audit. I took ManageXR through SOC 2 Type II and ISO 27001, and through the renewals each year.',
     time: 'A few hours a week through the audit, usually several months.',
     outcome:
-      'Controls that live in how your engineers already work, and evidence your auditor can use.',
+      'Working controls, and the evidence your auditor will ask for.',
   },
 ];

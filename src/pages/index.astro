@@ -9,31 +9,18 @@ import { offers } from '../data/offers';
 
 <Layout
   title="John Morgan"
-  description="Fractional CTO for founder-led software companies with 2 to 20 engineers. I help small engineering teams become AI-native teams that ship."
+  description="Fractional CTO for founder-led software companies with 2 to 20 engineers. I help teams build with AI agents, and set up how they hire and ship."
 >
   <SiteHeader active="home" />
 
   <main>
-    <section id="intro">
-      <div class="intro-head">
-        <div>
-          <h1>From a few engineers to a real engineering org</h1>
-          <p class="lead">
-            I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help
-            your team become an AI-native team that ships, and I build the engineering org around
-            it as the company grows.
-          </p>
-        </div>
-        <Image
-          src={headshot}
-          alt="John Morgan"
-          class="headshot"
-          width={112}
-          height={112}
-          densities={[1, 2]}
-          loading="eager"
-        />
-      </div>
+    <section id="intro" class="intro">
+      <h1>From a few engineers to a real engineering org</h1>
+      <p class="lead">
+        I'm a fractional CTO for founder-led software companies with 2 to 20 engineers. I help your
+        engineers build with AI agents, and I set up how the team hires and ships as the company
+        grows.
+      </p>
       <p>
         At ManageXR I took engineering from 3 to 15 engineers as Head of Engineering while ARR
         grew 30x. Along the way I made it an AI-native team, defined how we hired and shipped, and
@@ -48,6 +35,14 @@ import { offers } from '../data/offers';
         >.
       </p>
       <p><a class="cta" href="/consulting">Work with me</a></p>
+      <Image
+        src={headshot}
+        alt="John Morgan"
+        class="headshot"
+        width={200}
+        height={200}
+        loading="eager"
+      />
     </section>
 
     <section id="services">
@@ -65,7 +60,7 @@ import { offers } from '../data/offers';
     </section>
 
     <section id="testimonial">
-      <figure class="testimonial">
+      <figure class="testimonial testimonial-large">
         <blockquote>
           <p>
             John is that rare blend of S-tier engineer, excellent communicator, and product leader
@@ -77,23 +72,18 @@ import { offers } from '../data/offers';
     </section>
 
     <section id="philosophy">
-      <span class="eyebrow">Philosophy</span>
       <h2>How I think about engineering</h2>
       <p>
-        Excellent engineering depends on excellent communication. I write things down, make sure
-        the reasons behind decisions are documented, and care more about building the right thing
-        than the most complex one.
+        I write down what we decided and why, so nobody has to track down whoever wrote the code.
       </p>
       <p>
-        The best engineers are the ones who learn fastest, so I care about tight feedback loops
-        and getting the most out of every attempt. That's a big part of why I pushed agentic
+        The best engineers learn fastest, so I care about tight feedback loops. That's a big part of why I pushed agentic
         tools across ManageXR.
       </p>
       <p class="read-more"><a href="/philosophy">Read the full philosophy &rarr;</a></p>
     </section>
 
     <section id="experience">
-      <span class="eyebrow">Experience</span>
       <h2>Work &amp; education</h2>
 
       <ul class="role-list">
